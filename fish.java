@@ -61,10 +61,10 @@ public class fish {
 						else if(fishingPole.name.equalsIgnoreCase("???")) {
 							System.out.print("You cast your line\n");
 						}
-						File wavFile = new File("/workspaces/Mega-Java/607872__department64__whipstick-16.wav");
+						File wavFile = new File("607872__department64__whipstick-16.wav");
         				try (AudioInputStream audioStream = AudioSystem.getAudioInputStream(wavFile)) {
-            
-        				    // 1. Get the exact format of your WAV file
+        
+        					    // 1. Get the exact format of your WAV file
         				    AudioFormat format = audioStream.getFormat();
         				    DataLine.Info info = new DataLine.Info(Clip.class, format);
 										
@@ -72,14 +72,13 @@ public class fish {
         				    try (Clip clip = (Clip) AudioSystem.getLine(info)) {
         				        clip.open(audioStream);
         				        clip.start();
-							
-        				        Thread.sleep(clip.getMicrosecondLength() / 1000);
+						
+        				        fishCaught = catchFish(input, false);
         				    }
 						
         				} catch (UnsupportedAudioFileException | IOException | LineUnavailableException | InterruptedException e) {
         				    e.printStackTrace();
         				}
-						fishCaught = catchFish(input, false);
 						if(fishCaught == true) {
 							String ranFish = fishlist.getRan();
 							double ranFishPrice = 0.0;
