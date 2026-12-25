@@ -1,3 +1,4 @@
+import javax.sound.sampled.*;
 import java.util.*;
 import  java.io.*;
 public class fish {
@@ -60,6 +61,24 @@ public class fish {
 						else if(fishingPole.name.equalsIgnoreCase("???")) {
 							System.out.print("You cast your line\n");
 						}
+						File wavFile = new File("/workspaces/Mega-Java/607872__department64__whipstick-16.wav");
+        				try (AudioInputStream audioStream = AudioSystem.getAudioInputStream(wavFile)) {
+            
+        				    // 1. Get the exact format of your WAV file
+        				    AudioFormat format = audioStream.getFormat();
+        				    DataLine.Info info = new DataLine.Info(Clip.class, format);
+										
+        				    // 2. Request a Clip specifically for that format
+        				    try (Clip clip = (Clip) AudioSystem.getLine(info)) {
+        				        clip.open(audioStream);
+        				        clip.start();
+							
+        				        Thread.sleep(clip.getMicrosecondLength() / 1000);
+        				    }
+						
+        				} catch (UnsupportedAudioFileException | IOException | LineUnavailableException | InterruptedException e) {
+        				    e.printStackTrace();
+        				}
 						fishCaught = catchFish(input, false);
 						if(fishCaught == true) {
 							String ranFish = fishlist.getRan();
@@ -88,25 +107,22 @@ public class fish {
 								System.out.println("entered the rare achievement if statement");
 								fishingPole.rareCatchCounter ++;
 								if(fishingPole.rareCatchCounter == 1) {
-									fishingPole.rareCatchCounterAchievement.changeMethod("Is This Rare?...", "Catch your first Rare fish", true);
+									fishingPole.rareCatchCounterAchievement.changeMethod("RIs This Rare?...R", "Catch your first Rare fish", true);
 									fishingPole.rareCatchCounterAchievement.printThis();
-									Achievements firstRareAchievement = new Achievements("Is This Rare?...", "Catch your first Rare fish", true);
 									fishingPole.setAchievementObjects();
 									System.out.println("+ $50");
 									Bank.addMoneys(50);
 								}
 								else if(fishingPole.rareCatchCounter == 25) {
-									fishingPole.rareCatchCounterAchievement.changeMethod("Wow...Thats Rare", "Catch 25 Rare fish", true);
+									fishingPole.rareCatchCounterAchievement.changeMethod("RWow...Thats RareR", "Catch 25 Rare fish", true);
 									fishingPole.rareCatchCounterAchievement.printThis();
-									Achievements secondRareAchievement = new Achievements("Wow...Thats Rare", "Catch 25 Rare fish", true);
 									fishingPole.setAchievementObjects();
 									System.out.println("+ $80");
 									Bank.addMoneys(80);
 								}
 								else if(fishingPole.rareCatchCounter == 100) {
-									fishingPole.rareCatchCounterAchievement.changeMethod("DANG!!! BOY!", "Catch 100 Rare fish", true);
+									fishingPole.rareCatchCounterAchievement.changeMethod("RDANG!!! BOY!R", "Catch 100 Rare fish", true);
 									fishingPole.rareCatchCounterAchievement.printThis();
-									Achievements thirdRareAchievement = new Achievements("DANG!!! BOY!", "Catch 100 Rare fish", true);
 									fishingPole.setAchievementObjects();
 									System.out.println("+ $400");
 									Bank.addMoneys(400);
@@ -115,25 +131,22 @@ public class fish {
 							if(ranFish.contains("Gliched")) {
 								fishingPole.glichedCatchCounter ++;
 								if(fishingPole.glichedCatchCounter == 1) {
-									fishingPole.glichedCatchCounterAchievement.changeMethod("What The Heck Is This!? creepy...", "Catch your first Gliched fish", true);
+									fishingPole.glichedCatchCounterAchievement.changeMethod("GWhat The Heck Is This!? creepy...G", "Catch your first Gliched fish", true);
 									fishingPole.glichedCatchCounterAchievement.printThis();
-									Achievements firstGlichedAchievement = new Achievements("What The Heck Is This!? creepy...", "Catch your first Gliched fish", true);
 									fishingPole.setAchievementObjects();
 									System.out.println("+ $500");
 									Bank.addMoneys(500);
 								}
 								else if(fishingPole.glichedCatchCounter == 25) {
-									fishingPole.glichedCatchCounterAchievement.changeMethod("Okay. how did these fish get like this?", "Catch 25 Gliched fish", true);
+									fishingPole.glichedCatchCounterAchievement.changeMethod("GOkay. how did these fish get like this?G", "Catch 25 Gliched fish", true);
 									fishingPole.glichedCatchCounterAchievement.printThis();
-									Achievements secondGlichedAchievement = new Achievements("Okay. how did these fish get like this?", "Catch 25 Gliched fish", true);
 									fishingPole.setAchievementObjects();
 									System.out.println("+ $800");
 									Bank.addMoneys(800);
 								}
 								else if(fishingPole.glichedCatchCounter == 100) {
-									fishingPole.glichedCatchCounterAchievement.changeMethod("what, is, life......", "Catch 100 Gliched fish", true);
+									fishingPole.glichedCatchCounterAchievement.changeMethod("Gwhat, is, life......G", "Catch 100 Gliched fish", true);
 									fishingPole.glichedCatchCounterAchievement.printThis();
-									Achievements thirdGlichedAchievement = new Achievements("what, is, life......", "Catch 100 Gliched fish", true);
 									fishingPole.setAchievementObjects();
 									System.out.println("+ $4000");
 									Bank.addMoneys(4000);
@@ -220,25 +233,22 @@ public class fish {
 									System.out.println("entered the rare achievement if statement");
 									fishingPole.rareCatchCounter ++;
 									if(fishingPole.rareCatchCounter == 1) {
-										fishingPole.rareCatchCounterAchievement.changeMethod("Is This Rare?...", "Catch your first Rare fish", true);
+										fishingPole.rareCatchCounterAchievement.changeMethod("RIs This Rare?...R", "Catch your first Rare fish", true);
 										fishingPole.rareCatchCounterAchievement.printThis();
-										Achievements firstRareAchievement = new Achievements("Is This Rare?...", "Catch your first Rare fish", true);
 										fishingPole.setAchievementObjects();
 										System.out.println("+ $50");
 										Bank.addMoneys(50);
 									}
 									else if(fishingPole.rareCatchCounter == 25) {
-										fishingPole.rareCatchCounterAchievement.changeMethod("Wow...Thats Rare", "Catch 25 Rare fish", true);
+										fishingPole.rareCatchCounterAchievement.changeMethod("RWow...Thats RareR", "Catch 25 Rare fish", true);
 										fishingPole.rareCatchCounterAchievement.printThis();
-										Achievements secondRareAchievement = new Achievements("Wow...Thats Rare", "Catch 25 Rare fish", true);
 										fishingPole.setAchievementObjects();
 										System.out.println("+ $80");
 										Bank.addMoneys(80);
 									}
 									else if(fishingPole.rareCatchCounter == 100) {
-										fishingPole.rareCatchCounterAchievement.changeMethod("DANG!!! BOY!", "Catch 100 Rare fish", true);
+										fishingPole.rareCatchCounterAchievement.changeMethod("RDANG!!! BOY!R", "Catch 100 Rare fish", true);
 										fishingPole.rareCatchCounterAchievement.printThis();
-										Achievements thirdRareAchievement = new Achievements("DANG!!! BOY!", "Catch 100 Rare fish", true);
 										fishingPole.setAchievementObjects();
 										System.out.println("+ $400");
 										Bank.addMoneys(400);
@@ -247,25 +257,22 @@ public class fish {
 								if(ranFish.contains("Gliched")) {
 									fishingPole.glichedCatchCounter ++;
 									if(fishingPole.glichedCatchCounter == 1) {
-										fishingPole.glichedCatchCounterAchievement.changeMethod("What The Heck Is This!? creepy...", "Catch your first Gliched fish", true);
+										fishingPole.glichedCatchCounterAchievement.changeMethod("GWhat The Heck Is This!? creepy...G", "Catch your first Gliched fish", true);
 										fishingPole.glichedCatchCounterAchievement.printThis();
-										Achievements firstGlichedAchievement = new Achievements("What The Heck Is This!? creepy...", "Catch your first Gliched fish", true);
 										fishingPole.setAchievementObjects();
 										System.out.println("+ $500");
 										Bank.addMoneys(500);
 									}
 									else if(fishingPole.glichedCatchCounter == 25) {
-										fishingPole.glichedCatchCounterAchievement.changeMethod("Okay. how did these fish get like this?", "Catch 25 Gliched fish", true);
+										fishingPole.glichedCatchCounterAchievement.changeMethod("GOkay. how did these fish get like this?G", "Catch 25 Gliched fish", true);
 										fishingPole.glichedCatchCounterAchievement.printThis();
-										Achievements secondGlichedAchievement = new Achievements("Okay. how did these fish get like this?", "Catch 25 Gliched fish", true);
 										fishingPole.setAchievementObjects();
 										System.out.println("+ $800");
 										Bank.addMoneys(800);
 									}
 									else if(fishingPole.glichedCatchCounter == 100) {
-										fishingPole.glichedCatchCounterAchievement.changeMethod("what, is, life......", "Catch 100 Gliched fish", true);
+										fishingPole.glichedCatchCounterAchievement.changeMethod("Gwhat, is, life......G", "Catch 100 Gliched fish", true);
 										fishingPole.glichedCatchCounterAchievement.printThis();
-										Achievements thirdGlichedAchievement = new Achievements("what, is, life......", "Catch 100 Gliched fish", true);
 										fishingPole.setAchievementObjects();
 										System.out.println("+ $4000");
 										Bank.addMoneys(4000);
@@ -339,10 +346,12 @@ public class fish {
 					}
 					else if(sel.equalsIgnoreCase("8")) {
 						System.out.println("Printing Achievements!");
+						int k = 1;
 						for(int i = 0; i < Achievements.achievementsList.size(); i = i + 1) {
-							if(i != 3 && i != 2) {
-								System.out.println("\n" + (i + 1) + ". " + Achievements.printAchievement(i));
-							}
+							//System.out.println("index " + i + " of achievementsList is "+ Achievements.achievementsList.get(i).getName() + "\nthe current achievement is " + ((Achievements.achievementsList.get(i).getCompleted()) ? "Completed!" : "Not Completed!"));
+							if((Achievements.achievementsList.get(i) == fishingPole.achSecretRod && fishingPole.achSecretRod.getCompleted() == false) || Achievements.achievementsList.get(i).getName().length() <= 0) continue;
+							System.out.println("\n" + k + ". " + Achievements.printAchievement(i));
+							k = k + 1;
 						}
 					}
 					else if((sel.equalsIgnoreCase("9") && secret == false) || (sel.equalsIgnoreCase("10") && secret == true)) {
@@ -371,7 +380,7 @@ public class fish {
 									}
 									catch(Exception e) {}
 									System.out.println("C!eck TThne $t0re");
-									if(0 == 0) {
+									if(0 == 0) {// hehe, funn :)
 										shop.poles.add("???");
 									}
 								}
@@ -380,7 +389,7 @@ public class fish {
 							}
 							else if(sel.equalsIgnoreCase("n")) {
 								System.out.println("N̷O̷ ̷M̷O̷N̷E̷Y̷.̷.̷.̷ ̷N̷O̷ ̷E̷S̷C̷A̷P̷E̷.̷");
-								System.out.println("T̷h̷a̷n̷k̷’̷s̷ ̷f̷o̷r̷ ̷b̷e̷i̷n̷g̷ ̷h̷o̷n̷e̷s̷t̷");
+								System.out.println("T̷h̷a̷n̷k̷’̷s̷ ̷f̷o̷r̷ ̷b̷e̷i̷n̷g̷ ̷h̷o̷n̷e̷s̷t̷");// AHHHH WTF IS HAPPENING!!
 							}
 						}
 						while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
@@ -422,7 +431,7 @@ public class fish {
 				}
 			}
 			else if(sel.equalsIgnoreCase("4")) {
-				System.out.print("are you sure you want to Load? This will delete you current data.(y/n)");
+				System.out.print("Are you sure you want to Load? This will delete you current data.(y/n)");
 				try {
 					sel = getInput(input);
 				}
@@ -455,41 +464,33 @@ public class fish {
 						}
 						fishingPole.rareCatchCounter = Integer.parseInt(reader.nextLine().substring(18));
 						if(fishingPole.rareCatchCounter > 0) {
-							if(fishingPole.rareCatchCounter > 1) {
-								if(fishingPole.rareCatchCounter > 25) {
-									if(fishingPole.rareCatchCounter >= 100) {
-										Achievements thirdRareAchievement = new Achievements("DANG!!! BOY!", "Catch 100 Rare fish", true);
-										fishingPole.setAchievementObjects();
-									}
-								}
-								else if(fishingPole.rareCatchCounter >= 25) {
-									Achievements secondRareAchievement = new Achievements("Wow...Thats Rare", "Catch 25 Rare fish", true);
-									fishingPole.setAchievementObjects();
-								}
+							if(fishingPole.rareCatchCounter >= 100) {
+								fishingPole.rareCatchCounterAchievement.changeMethod("RDANG!!! BOY!R", "Catch 100 Rare fish", true);
+								fishingPole.setAchievementObjects();
 							}
-							else if(fishingPole.rareCatchCounter >= 1) {
-								Achievements firstRareAchievement = new Achievements("Is This Rare?...", "Catch your first Rare fish", true);
+							else if(fishingPole.rareCatchCounter >= 25) {
+								fishingPole.rareCatchCounterAchievement.changeMethod("RWow...Thats RareR", "Catch 25 Rare fish", true);
+								fishingPole.setAchievementObjects();
+							}
+							else {
+								fishingPole.rareCatchCounterAchievement.changeMethod("RIs This Rare?...R", "Catch your first Rare fish", true);
 								fishingPole.setAchievementObjects();
 							}
 						}
 						fishingPole.glichedCatchCounter = Integer.parseInt(reader.nextLine().substring(21));
 						if(fishingPole.glichedCatchCounter > 0) {
-							if(fishingPole.glichedCatchCounter > 1) {
-								if(fishingPole.glichedCatchCounter > 25) {
-									if(fishingPole.glichedCatchCounter >= 100) {
-										Achievements thirdGlichedAchievement = new Achievements("what, is, life......", "Catch 100 Gliched fish", true);
-										fishingPole.setAchievementObjects();
-									}
-								}
-								else if(fishingPole.glichedCatchCounter >= 25) {
-									Achievements secondGlichedAchievement = new Achievements("Okay. how did these fish get like this?", "Catch 25 Gliched fish", true);
-									fishingPole.setAchievementObjects();
-								}
-							}
-							else if(fishingPole.glichedCatchCounter >= 1) {
-								Achievements firstGlichedAchievement = new Achievements("What The Heck Is This!? creepy...", "Catch your first Gliched fish", true);
+							if(fishingPole.glichedCatchCounter >= 100) {
+								fishingPole.glichedCatchCounterAchievement.changeMethod("Gwhat, is, life......G", "Catch 100 Gliched fish", true);
 								fishingPole.setAchievementObjects();
 							}
+							else if(fishingPole.glichedCatchCounter >= 25) {
+								fishingPole.glichedCatchCounterAchievement.changeMethod("GOkay. how did these fish get like this?G", "Catch 25 Gliched fish", true);
+								fishingPole.setAchievementObjects();
+							}
+							else {
+								fishingPole.glichedCatchCounterAchievement.changeMethod("What The Heck Is This!? creepy...G", "Catch your first Gliched fish", true);
+								fishingPole.setAchievementObjects();
+							}	
 						}
 						fishingPole.mysticBonus = Double.parseDouble(reader.nextLine().substring(13));
 						fishingPole.permanentBoost = Double.parseDouble(reader.nextLine().substring(16));

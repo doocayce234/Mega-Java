@@ -124,14 +124,14 @@ public class fishlist {
 
 
 	public static String getRan() {
-		int ran = (int) (Math.random() * 49);
+		int ran = (int) (Math.random() * 50);
 		while(fishingPole.currentBaitName.equalsIgnoreCase("Fish bait: Chicken Nuggets") && ((prices.get(ran) < 12.98 && Math.random() < .579) || (prices.get(ran) < 9.01 && Math.random() < .700))){
 		    System.out.println("Bait BEING Bait...\nOG fish caught: " + fish.get(ran) + "" + prices.get(ran));
-		    ran = (int) (Math.random() * 49);
+		    ran = (int) (Math.random() * 50);
 		}
 		while(fishingPole.currentBaitName.equalsIgnoreCase("Fish bait: Worms") && prices.get(ran) < 10.00 && Math.random() < .500){
 		    System.out.println("Bait being Bait...\nOG fish caught: " + fish.get(ran) + "" + prices.get(ran));
-		    ran = (int) (Math.random() * 49);
+		    ran = (int) (Math.random() * 50);
 		}
 		return (fishingPole.currentBaitName.equalsIgnoreCase("Fish bait: Worms") ? (Math.random() < .255) : (fishingPole.currentBaitName.equalsIgnoreCase("Fish bait: Chicken Nuggets") ? Math.random() < .400 : Math.random() < .155)) ? "Rare " + fish.get(ran) + "" + (prices.get(ran) + 20.00) : (fishingPole.name.equalsIgnoreCase("???") && Math.random() > .500) ? "Gliched " + fish.get(ran) + "" + prices.get(ran) : "" + fish.get(ran) + "" + prices.get(ran);
 	}

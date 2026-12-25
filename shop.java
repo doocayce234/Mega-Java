@@ -41,7 +41,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("2") && fishingPole.boughtPoles.contains("Traveler Rod")) {
 			do {
@@ -55,7 +55,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("2")) {
 			do {
@@ -77,7 +77,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("3") && fishingPole.boughtPoles.contains("Fortune Rod")) {
 			do {
@@ -91,7 +91,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("3")) {
 			do {
@@ -113,7 +113,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("4") && fishingPole.boughtPoles.contains("Mystic Rod")) {
 			do {
@@ -127,7 +127,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("4")) {
 			do {
@@ -149,7 +149,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("5") && fishingPole.boughtPoles.contains("Legend Rod")) {
 			do {
@@ -163,7 +163,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("5")) {
 			do {
@@ -185,7 +185,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("6") && fishingPole.boughtPoles.contains("3 Letter word Upgrade")) {
 			do {
@@ -199,7 +199,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("6")) {
 			do {
@@ -220,7 +220,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("7") && fishingPole.boughtPoles.contains("1 Letter word Upgrade")) {
 			do {
@@ -234,7 +234,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("7")) {
 			do {
@@ -255,7 +255,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("8") && fishingPole.boughtPoles.contains("Fish bait: Worms")) {
 			do {
@@ -269,7 +269,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("8")) {
 			do {
@@ -290,7 +290,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("9") && fishingPole.boughtPoles.contains("Fish bait: Chicken Nuggets")) {
 			do {
@@ -304,7 +304,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("9")) {
 			do {
@@ -325,7 +325,7 @@ public class shop {
 					System.out.println("Not Equipped!");
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
 		}
 		else if(sel.equalsIgnoreCase("10") && (fish.secret2 == true || fishingPole.name.equalsIgnoreCase("???"))) {
 			do {
@@ -355,6 +355,8 @@ public class shop {
 					Bank.subMoneys(00000.00);
 				    fishingPole.name = "???";
 				    fishingPole.boughtPoles += "???";
+					fishingPole.achSecretRod.changeCompletedMethod(true);
+					fishingPole.achSecretRod.printThis();
 				    if(poles.contains("???")){
 				        poles.remove(poles.indexOf("???"));
 				    }
@@ -366,7 +368,11 @@ public class shop {
 					fish.Cfish = false;
 				}
 			}
-			while(sel.equalsIgnoreCase("y") && sel.equalsIgnoreCase("n"));
+			while(!sel.equalsIgnoreCase("y") && !sel.equalsIgnoreCase("n"));
+		}
+		if(fishingPole.achSecretRod.getCompleted() == false && fishingPole.boughtPoles.substring(11).contains("Rod")) {
+			fishingPole.equipFirstRod.changeCompletedMethod(true);
+			fishingPole.equipFirstRod.printThis();
 		}
 	}
 	public static String buy(String num) {

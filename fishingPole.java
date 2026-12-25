@@ -83,6 +83,12 @@ public class fishingPole {
 			break;
 		}
 		Bank.addMoneys(price);
+		if(achRich.getCompleted() != true && Bank.getMoneys() >= 1000.00){
+			achRich.changeCompletedMethod(true);
+			achRich.printThis();
+			System.out.println("+ $30.00");
+			Bank.addMoneys(30);
+		}
 		fishlist.addCaughtFishName(fishName);
 		catchCounter++;
 		return price;
@@ -97,26 +103,26 @@ public class fishingPole {
 	}
 	public static void setAchievementObjects(){
 	    switch(rareCatchCounterAchievement.getName()){
-	        case "": rareCatchCounterAchievement.changeMethod("Is This Rare?...", "Catch your first Rare fish", false);
+	        case "": if(rareCatchCounter > 0) { rareCatchCounterAchievement.changeMethod("RIs This Rare?...R", "Catch your first Rare fish", true); }
 	        break;
 	        
-	        case "Is This Rare?...": rareCatchCounterAchievement.changeMethod("Wow...Thats Rare", "Catch 25 Rare fish", false);
+	        case "RIs This Rare?...R": System.out.println("setAchievementObjects: RIs tthisRare?...R == " + rareCatchCounterAchievement.getName()); if(rareCatchCounter >= 25) { rareCatchCounterAchievement.changeMethod("RWow...Thats RareR", "Catch 25 Rare fish", true); }
 	        break;
 	        
-	        case "Wow...Thats Rare": rareCatchCounterAchievement.changeMethod("DANG!!! BOY!", "Catch 100 Rare fish", false);
+	        case "RWow...Thats RareR": if(rareCatchCounter >= 100) { rareCatchCounterAchievement.changeMethod("RDANG!!! BOY!R", "Catch 100 Rare fish", true); }
 	        break;
 	        
 	        default: 
 	        break;
 	    }
 	    switch(glichedCatchCounterAchievement.getName()){
-	        case "": glichedCatchCounterAchievement.changeMethod("What The Heck Is This!? creepy...", "Catch your first Gliched fish", false);
+	        case "": if(glichedCatchCounter > 0) { glichedCatchCounterAchievement.changeMethod("GWhat The Heck Is This!? creepy...G", "Catch your first Gliched fish", true); }
 	        break;
 	        
-	        case "What The Heck Is This!? creepy...": glichedCatchCounterAchievement.changeMethod("Okay. how did these fish get like this?", "Catch 25 Gliched fish", false);
+	        case "What The Heck Is This!? creepy...": if(glichedCatchCounter >= 25) { glichedCatchCounterAchievement.changeMethod("GOkay. how did these fish get like this?G", "Catch 25 Gliched fish", true); }
 	        break;
 	        
-	        case "Okay. how did these fish get like this?": glichedCatchCounterAchievement.changeMethod("what, is, life......", "Catch 100 Gliched fish", false);
+	        case "Okay. how did these fish get like this?": if(glichedCatchCounter >= 100) { glichedCatchCounterAchievement.changeMethod("Gwhat, is, life......G", "Catch 100 Gliched fish", true); }
 	        break;
 	        
 	        default:

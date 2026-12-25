@@ -1,0 +1,14 @@
+Bank: 1726.7600000000007
+permanateBank: 2756.7599999999975
+moneySpent: 1000.0
+name: Fortune Rod
+boughtPoles: Beginner RodFortune RodFish bait: Chicken Nuggets
+catchCounter: 122
+rareCatchCounter: 28
+glichedCatchCounter: 0
+mysticBouns: 0.0
+permanentBoost: 0.0
+letterUpgrade: 0
+Equipped bait: Fish bait: Chicken Nuggets
+secret: false
+Rare Sheepshead, Carp, Sole, Sturgeon, Bonito, Tilapia, Swordfish, Triggerfish, Kingfish, Bass, Rare Swordfish, Blackfish, Rare Swordfish, Tuna, Wahoo, Herring, Lingcod, Grouper, Carp, Drum, Halibut, Swordfish, Bluefish, Pike, Zander, Tuna, Cod, Carp, Yellowtail, Whitefish, Perch, Amberjack, Bass, Lingcod, Catfish, Rare Butterfish, Pollock, Salmon, Lingcod, Redfish, Rare Yellowtail, Tilefish, Amberjack, Tilapia, Yellowtail, Grouper, Carp, Pollock, Sturgeon, Barracuda, Yellowfin Tuna, Redfish, Swordfish, Snapper, Rare Whitefish, Pike, Triggerfish, Barracuda, Blackfish, Rare Bonito, Ocean Perch, Smelt, Sturgeon, Rare Lingcod, Drum, Mackerel, Rare Drum, Rockfish, Bluefin Tuna, Blackfish, Triggerfish, Sole, Rare Swordfish, Yellowtail, Halibut, Salmon, Rare Ocean Perch, Kingfish, Bluefish, Triggerfish, Bonito, Rare Ocean Perch, Bluefish, Rare Yellowfin Tuna, Redfish, Rare Arctic Char, Lingcod, Wahoo, Ocean Perch, Whitefish, Yellowtail, Wahoo, Sole, Sturgeon, Yellowtail, Wahoo, Rare Wahoo, Rare Halibut, Rare Mackerel, Rare Cod, Kingfish, Rare Bluefin Tuna, Rare Eel, Rare Swordfish, Rare Sturgeon, Rare Marlin, Mahimahi, Rare Trout, Flounder, Rare Amberjack, Rare Marlin, Marlin, Bonito, Anchovy, Wahoo, Yellowtail, Grouper, Tilefish, Rare Wahoo, Marlin, Rare Bluefin Tuna, Sturgeon
