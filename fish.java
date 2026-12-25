@@ -12,7 +12,7 @@ public class fish {
 	public static void main(String[] args) throws InterruptedException {
 		fishingPole.setAchievementObjects();
 		input = new Scanner(System.in);
-		boolean loop = true;
+		boolean loop = true;//hello :) (this was typed from me phone)
 		do {
 			System.out.println("Welcome to the FISH game!");
 			System.out.println("select an option\n1. Play\n2. Rules\n3. Save\n4. Load\n5. Exit");
